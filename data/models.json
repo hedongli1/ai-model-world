@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 224,
+      "models": 225,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -171,7 +171,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 117,
+      "models": 118,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -231,7 +231,7 @@
     {
       "id": "critpt",
       "inEci": false,
-      "models": 197,
+      "models": 198,
       "randomBaseline": 0,
       "releaseDate": "2025-09-30",
       "scoreCeiling": 100,
@@ -423,7 +423,7 @@
     {
       "id": "frontiermath_tier_4_v2",
       "inEci": true,
-      "models": 91,
+      "models": 93,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 100,
@@ -435,7 +435,7 @@
     {
       "id": "frontiermath_tiers_1_3_v2",
       "inEci": true,
-      "models": 119,
+      "models": 121,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 95,
@@ -447,7 +447,7 @@
     {
       "id": "furniture_assembly",
       "inEci": true,
-      "models": 48,
+      "models": 49,
       "randomBaseline": 30,
       "releaseDate": "2026-09-23",
       "scoreCeiling": 100,
@@ -495,7 +495,7 @@
     {
       "id": "gpqa_diamond",
       "inEci": true,
-      "models": 226,
+      "models": 227,
       "randomBaseline": 25,
       "releaseDate": "2023-11-20",
       "scoreCeiling": 97,
@@ -675,7 +675,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 50,
+      "models": 51,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -711,7 +711,7 @@
     {
       "id": "mystery_game_puzzles",
       "inEci": true,
-      "models": 112,
+      "models": 113,
       "randomBaseline": 9.22,
       "releaseDate": "2026-07-30",
       "scoreCeiling": 100,
@@ -807,7 +807,7 @@
     {
       "id": "proofbench",
       "inEci": true,
-      "models": 99,
+      "models": 100,
       "randomBaseline": 0,
       "releaseDate": "2026-01-30",
       "scoreCeiling": 100,
@@ -855,7 +855,7 @@
     {
       "id": "simpleqa_verified",
       "inEci": true,
-      "models": 117,
+      "models": 118,
       "randomBaseline": 0,
       "releaseDate": "2025-09-09",
       "scoreCeiling": 100,
@@ -879,7 +879,7 @@
     {
       "id": "spireclimb",
       "inEci": true,
-      "models": 16,
+      "models": 17,
       "randomBaseline": 0,
       "releaseDate": "2026-10-14",
       "scoreCeiling": 100,
@@ -891,7 +891,7 @@
     {
       "id": "spireclimb_sts1_a20_heart",
       "inEci": false,
-      "models": 16,
+      "models": 17,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -903,7 +903,7 @@
     {
       "id": "spireclimb_sts2_a10",
       "inEci": false,
-      "models": 16,
+      "models": 17,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1131,7 +1131,7 @@
     {
       "id": "webdev_arena_elo",
       "inEci": false,
-      "models": 136,
+      "models": 137,
       "randomBaseline": null,
       "releaseDate": "2024-12-10",
       "scoreCeiling": null,
@@ -1177,7 +1177,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-11-30T10:31:52.863Z",
+  "generatedAt": "2026-12-01T04:10:37.595Z",
   "models": [
     {
       "benchmarks": {
@@ -1259,7 +1259,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -1288,11 +1288,10 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 2,
-        "outputPerMTok": 8
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -1302,8 +1301,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -1329,7 +1326,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -1358,11 +1355,10 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.4
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -1373,8 +1369,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -3128,9 +3122,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0086,
+        "cachedInputPerMTok": 0.02499,
         "inputPerMTok": 0.04347826,
-        "outputPerMTok": 0.09
+        "outputPerMTok": 0.08695652
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -3199,7 +3193,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -3225,17 +3219,16 @@
       "params": {
         "activeB": null,
         "confidence": "estimated",
-        "sizeTier": 3,
-        "sizeTierBasis": "price+naming",
+        "sizeTier": 5,
+        "sizeTierBasis": "naming",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.023,
-        "inputPerMTok": 0.23,
-        "outputPerMTok": 0.58
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -3245,9 +3238,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -4703,9 +4693,9 @@
         "totalB": 235.09
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0574,
+        "cachedInputPerMTok": 0.047475,
         "inputPerMTok": 0.15,
-        "outputPerMTok": 0.6
+        "outputPerMTok": 0.75
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -5932,8 +5922,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.08,
-        "inputPerMTok": 0.14,
-        "outputPerMTok": 0.57
+        "inputPerMTok": 0.14944748,
+        "outputPerMTok": 0.59
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -6380,8 +6370,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.014,
-        "inputPerMTok": 0.10461323,
-        "outputPerMTok": 0.41845294
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -6518,8 +6508,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.38,
-        "outputPerMTok": 1.6
+        "inputPerMTok": 0.4,
+        "outputPerMTok": 1.8
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -6741,8 +6731,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.167,
-        "outputPerMTok": 0.891
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.8
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -6815,8 +6805,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.1148,
-        "inputPerMTok": 1,
-        "outputPerMTok": 5
+        "inputPerMTok": 0.574,
+        "outputPerMTok": 2.294
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -6981,7 +6971,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.072,
+        "cachedInputPerMTok": 0.24,
         "inputPerMTok": 0.86956522,
         "outputPerMTok": 3.47826087
       },
@@ -7737,8 +7727,8 @@
         "openWeights": "models.dev",
         "params.activeB": "derived",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -7764,7 +7754,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": false
@@ -7793,11 +7783,10 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.05,
+        "inputPerMTok": null,
         "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -7806,7 +7795,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -7862,8 +7850,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.11,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.88
+        "inputPerMTok": 0.21,
+        "outputPerMTok": 1.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -11526,9 +11514,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 1.31,
-        "outputPerMTok": 7.88
+        "cachedInputPerMTok": 0.52,
+        "inputPerMTok": 1.04,
+        "outputPerMTok": 6.24
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -13148,7 +13136,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.15,
+        "inputPerMTok": 0.2,
         "outputPerMTok": 0.5
       },
       "provenance": {
@@ -13970,9 +13958,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0676,
-        "inputPerMTok": 0.338,
-        "outputPerMTok": 1.014
+        "cachedInputPerMTok": 0.25,
+        "inputPerMTok": 2,
+        "outputPerMTok": 6
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -13990,9 +13978,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -14579,7 +14567,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -14625,14 +14613,13 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.4,
-        "outputPerMTok": 0.4
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
@@ -14644,8 +14631,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -16375,8 +16360,8 @@
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
         "pricing.cachedInputPerMTok": "litellm",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -20597,8 +20582,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 1.5,
-        "inputPerMTok": 13.5,
-        "outputPerMTok": 67.5
+        "inputPerMTok": 15,
+        "outputPerMTok": 75
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -20619,8 +20604,8 @@
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
         "pricing.cachedInputPerMTok": "litellm",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -24913,8 +24898,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.3,
-        "inputPerMTok": 2.7,
-        "outputPerMTok": 13.5
+        "inputPerMTok": 3,
+        "outputPerMTok": 15
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -24934,8 +24919,8 @@
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
         "pricing.cachedInputPerMTok": "litellm",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -27734,8 +27719,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -28217,8 +28202,8 @@
         "openWeights": "models.dev",
         "params.activeB": "derived",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -28358,8 +28343,8 @@
         "openWeights": "models.dev",
         "params.activeB": "derived",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -33632,8 +33617,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.0924,
-        "inputPerMTok": 0.03,
-        "outputPerMTok": 0.03
+        "inputPerMTok": 0.8897,
+        "outputPerMTok": 1.4675
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -35006,7 +34991,7 @@
         "totalB": 680.57
       },
       "pricing": {
-        "cachedInputPerMTok": 0.14,
+        "cachedInputPerMTok": 0.25,
         "inputPerMTok": 0.275,
         "outputPerMTok": 1.1
       },
@@ -37573,7 +37558,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.028,
         "inputPerMTok": 0.15,
-        "outputPerMTok": 0.3
+        "outputPerMTok": 0.399
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39553,7 +39538,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.27,
-        "outputPerMTok": 1
+        "outputPerMTok": 1.08
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40544,7 +40529,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -40587,7 +40572,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.42
       },
@@ -40608,6 +40593,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -40749,7 +40735,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -40783,7 +40769,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
+        "cachedInputPerMTok": 0.01875,
         "inputPerMTok": 0.052,
         "outputPerMTok": 0.21
       },
@@ -40798,6 +40784,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -41531,8 +41518,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.36
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "benchmarks.eci": "epoch.ai",
@@ -41549,8 +41536,8 @@
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
         "pricing.cachedInputPerMTok": "litellm",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -41677,8 +41664,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.36
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -41804,9 +41791,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0285,
-        "inputPerMTok": 0.1425,
-        "outputPerMTok": 3.325
+        "cachedInputPerMTok": 0.03,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 2.5
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41824,9 +41811,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -44621,8 +44608,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 1.8,
-        "outputPerMTok": 10.8
+        "inputPerMTok": 2,
+        "outputPerMTok": 12
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -50896,7 +50883,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.099,
+        "inputPerMTok": 0.092,
         "outputPerMTok": 0.299
       },
       "provenance": {
@@ -51394,9 +51381,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.3
+        "cachedInputPerMTok": 0.0425,
+        "inputPerMTok": 0.0765,
+        "outputPerMTok": 0.255
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -52804,7 +52791,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.015,
         "inputPerMTok": 0.06,
-        "outputPerMTok": 0.25
+        "outputPerMTok": 0.15
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -53971,6 +53958,76 @@
       },
       "capabilities": {
         "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-01T04:10:37.595Z",
+      "id": "inclusionai/ling-3.2-air",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 32768,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 3.2 AIR",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.05,
+        "inputPerMTok": 0.5,
+        "outputPerMTok": 1
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "openrouter",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
+        "releaseDate": "openrouter",
+        "releaseDatePrecision": "openrouter",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-25",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "inclusionai-ling-3-2-air",
+      "trainingComputeFlop": null,
+      "vendorId": "inclusionai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -54973,7 +55030,7 @@
           "text"
         ]
       },
-      "name": "LFM2.5 24B A2B",
+      "name": "LFM2.5-24B-A2B",
       "openWeights": true,
       "params": {
         "activeB": 2,
@@ -56132,7 +56189,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.055,
+        "inputPerMTok": 0.0485,
         "outputPerMTok": 0.345
       },
       "provenance": {
@@ -56565,7 +56622,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -56594,9 +56651,9 @@
         "totalB": 88.59
       },
       "pricing": {
-        "cachedInputPerMTok": 0.175,
-        "inputPerMTok": 0.35,
-        "outputPerMTok": 0.4
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 2,
+        "outputPerMTok": 2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -56612,9 +56669,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "epoch.ai",
         "releaseDatePrecision": "epoch.ai",
         "scores": "derived",
@@ -58010,6 +58066,22 @@
           "score": 27.2,
           "source": "models.dev",
           "sourceUrl": "https://research.meta.ai/blog/muse-ember",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tier_4_v2",
+          "score": 43.9,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tiers_1_3_v2",
+          "score": 72.63,
+          "source": "epoch.ai",
+          "sourceUrl": null,
           "unit": "pct"
         },
         {
@@ -64209,7 +64281,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -64237,7 +64309,7 @@
         "totalB": 23.57
       },
       "pricing": {
-        "cachedInputPerMTok": 0.25,
+        "cachedInputPerMTok": null,
         "inputPerMTok": 0.5,
         "outputPerMTok": 1.5
       },
@@ -64255,9 +64327,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -64631,8 +64702,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32871,
-        "outputPerMTok": 0.43828
+        "inputPerMTok": 0.32682,
+        "outputPerMTok": 0.43576
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -70409,7 +70480,7 @@
       "id": "moondream/moondream3.1-9b-a2b",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 4096,
+      "maxOutput": null,
       "modalities": {
         "input": [
           "image",
@@ -70436,7 +70507,6 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
-        "maxOutput": "openrouter",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
@@ -74731,8 +74801,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.012,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.2
+        "inputPerMTok": 0.06,
+        "outputPerMTok": 0.24
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -75514,7 +75584,7 @@
       "id": "nvidia/nemotron-3.5-super-vl",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 131072,
+      "maxOutput": 943718,
       "modalities": {
         "input": [
           "image",
@@ -75537,7 +75607,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.02,
         "inputPerMTok": 0.15,
-        "outputPerMTok": 0.45
+        "outputPerMTok": 0.47
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -92682,11 +92752,11 @@
     },
     {
       "benchmarks": {
-        "aime": null,
+        "aime": 100,
         "arc_agi_2": 85.83,
         "eci": 162.63,
         "fiction_live": null,
-        "gpqa_diamond": null,
+        "gpqa_diamond": 96.21,
         "swe_bench_pro": null,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
@@ -92706,6 +92776,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 70,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1050000,
@@ -92739,8 +92817,10 @@
         "outputPerMTok": 10
       },
       "provenance": {
+        "benchmarks.aime": "epoch.ai",
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
+        "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -92764,6 +92844,14 @@
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "ale_bench",
@@ -92806,6 +92894,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 78,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "dtbench",
           "score": 97.33,
           "source": "epoch.ai",
@@ -92822,6 +92918,38 @@
         },
         {
           "attribution": "third-party",
+          "league": "frontiermath_tier_4_v2",
+          "score": 95.12,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tiers_1_3_v2",
+          "score": 92.63,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 90.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "gpqa_diamond",
+          "score": 96.21,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "lmca",
           "score": 57.04,
           "source": "epoch.ai",
@@ -92830,8 +92958,56 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 70,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mystery_game_puzzles",
+          "score": 93,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simplebench",
           "score": 69.9,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 70.8,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb",
+          "score": 19.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts1_a20_heart",
+          "score": 18.33,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts2_a10",
+          "score": 21.33,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -93885,8 +94061,8 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.015,
-        "inputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.02,
+        "inputPerMTok": 0.055,
         "outputPerMTok": 0.2
       },
       "provenance": {
@@ -96140,6 +96316,73 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 32000,
+      "firstSeenAt": "2026-12-01T04:10:37.595Z",
+      "id": "ovh/olala-mini-7a1b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 32000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Olala mini 7A1B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 6.76
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-18",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "ovh-olala-mini-7a1b",
+      "trainingComputeFlop": null,
+      "vendorId": "ovh"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
@@ -97556,6 +97799,78 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-01T04:10:37.595Z",
+      "id": "radixark/daisyrose-27b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DaisyRose-27B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 27.78
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.0375,
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 1.875
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-18",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "radixark-daisyrose-27b",
+      "trainingComputeFlop": null,
+      "vendorId": "radixark"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
@@ -97779,7 +98094,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.3,
+        "inputPerMTok": 0.25,
         "outputPerMTok": 1
       },
       "provenance": {
@@ -98771,14 +99086,14 @@
       "params": {
         "activeB": null,
         "confidence": "estimated",
-        "sizeTier": 2,
+        "sizeTier": 3,
         "sizeTierBasis": "price",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.15,
-        "inputPerMTok": 0.95,
-        "outputPerMTok": 4
+        "cachedInputPerMTok": 0.3,
+        "inputPerMTok": 1.9,
+        "outputPerMTok": 6
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -100080,6 +100395,117 @@
         }
       ],
       "slug": "stepfun-step-3-7-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "stepfun"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": 1570.15
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "webdev_arena_elo",
+          "score": 1570.15,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "elo"
+        }
+      ],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-01T04:10:37.595Z",
+      "id": "stepfun/step-5",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 65536,
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.10504,
+        "inputPerMTok": 1.05043,
+        "outputPerMTok": 3.00124
+      },
+      "provenance": {
+        "benchmarks.webdev_arena_elo": "epoch.ai",
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-30",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "critpt",
+          "score": 20.86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "proofbench",
+          "score": 42,
+          "source": "epoch.ai",
+          "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "webdev_arena_elo",
+          "score": 1570.15,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "elo"
+        }
+      ],
+      "slug": "stepfun-step-5",
       "trainingComputeFlop": null,
       "vendorId": "stepfun"
     },
@@ -101473,9 +101899,9 @@
         "totalB": 298.79
       },
       "pricing": {
-        "cachedInputPerMTok": 0.051,
-        "inputPerMTok": 0.17,
-        "outputPerMTok": 0.566661
+        "cachedInputPerMTok": 0.06,
+        "inputPerMTok": 0.18,
+        "outputPerMTok": 0.6
       },
       "provenance": {
         "benchmarks.swe_bench_vendor": "models.dev",
@@ -101489,9 +101915,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -103409,7 +103835,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -103433,18 +103859,15 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price",
+        "confidence": "unknown",
         "totalB": null
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.25,
-        "outputPerMTok": 0.25
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -103453,9 +103876,6 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -103481,7 +103901,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -103505,18 +103925,15 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price",
+        "confidence": "unknown",
         "totalB": null
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.25,
-        "outputPerMTok": 0.25
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -103525,9 +103942,6 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -104762,9 +105176,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -108721,7 +109135,7 @@
         "totalB": 306.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.01,
+        "cachedInputPerMTok": 0.02,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.3
       },
@@ -108889,9 +109303,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 1,
-        "outputPerMTok": 3
+        "cachedInputPerMTok": 0.22,
+        "inputPerMTok": 1.1,
+        "outputPerMTok": 3.3
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -108905,9 +109319,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -109073,9 +109487,9 @@
         "totalB": 306.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0031,
-        "inputPerMTok": 0.14812,
-        "outputPerMTok": 0.29624
+        "cachedInputPerMTok": 0.0057,
+        "inputPerMTok": 0.2857,
+        "outputPerMTok": 0.5714
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -109208,7 +109622,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.0071,
         "inputPerMTok": 0.48,
-        "outputPerMTok": 1.044
+        "outputPerMTok": 1.7143
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -109965,8 +110379,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -113848,38 +114262,38 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 345 行；去重后 432 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
-      "note": "请求 348 个开源模型，成功 347，失败 1",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
+      "note": "请求 350 个开源模型，成功 349，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
-      "note": "7193 条（对话类 4948 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
+      "note": "7213 条（对话类 4960 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
-      "note": "models.json 664 条；api.json 327 provider / 10129 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
+      "note": "models.json 667 条；api.json 323 provider / 9680 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
-      "note": "472 条；已剔除 artificial_analysis 215 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
+      "note": "472 条；已剔除 artificial_analysis 216 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -113888,8 +114302,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-11-30T10:31:52.863Z",
-      "note": "522 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-01T04:10:37.595Z",
+      "note": "523 条（language 323 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -113911,7 +114325,7 @@
       "homepage": "https://ai21.com",
       "id": "ai21",
       "motif": "scribe",
-      "name": "AI21 Labs",
+      "name": "Ai21",
       "nameZh": "AI21"
     },
     {
@@ -114449,6 +114863,16 @@
       "continent": "west",
       "country": "ZZ",
       "homepage": null,
+      "id": "ovh",
+      "motif": "wanderer",
+      "name": "OVH",
+      "nameZh": "OVH"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
       "id": "paddlepaddle",
       "motif": "wanderer",
       "name": "Paddlepaddle",
@@ -114533,6 +114957,16 @@
       "motif": "wanderer",
       "name": "Quiverai",
       "nameZh": "Quiverai"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "radixark",
+      "motif": "wanderer",
+      "name": "Radixark",
+      "nameZh": "Radixark"
     },
     {
       "accentColor": "#7c8da6",
