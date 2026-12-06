@@ -184,8 +184,8 @@
       "total": 818
     },
     "capabilities.promptCaching": {
-      "filled": 673,
-      "pct": 82.3,
+      "filled": 672,
+      "pct": 82.2,
       "total": 818
     },
     "capabilities.reasoning": {
@@ -289,18 +289,18 @@
       "total": 818
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 500,
-      "pct": 61.1,
+      "filled": 499,
+      "pct": 61,
       "total": 818
     },
     "pricing.inputPerMTok": {
-      "filled": 672,
-      "pct": 82.2,
+      "filled": 671,
+      "pct": 82,
       "total": 818
     },
     "pricing.outputPerMTok": {
-      "filled": 662,
-      "pct": 80.9,
+      "filled": 661,
+      "pct": 80.8,
       "total": 818
     },
     "releaseDate": {
@@ -1907,15 +1907,15 @@
       "contextWindow": 750,
       "maxOutput": 721,
       "modalities": 762,
-      "pricing.inputPerMTok": 630,
-      "pricing.outputPerMTok": 621
+      "pricing.inputPerMTok": 629,
+      "pricing.outputPerMTok": 620
     },
     "before": {
       "contextWindow": 669,
       "maxOutput": 639,
       "modalities": 684,
-      "pricing.inputPerMTok": 509,
-      "pricing.outputPerMTok": 502
+      "pricing.inputPerMTok": 508,
+      "pricing.outputPerMTok": 501
     },
     "bySource": {
       "contextWindow": {
@@ -1950,7 +1950,7 @@
     },
     "liveModels": 762
   },
-  "generatedAt": "2026-12-05T21:28:09.909Z",
+  "generatedAt": "2026-12-06T09:26:25.695Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2057,7 +2057,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 684 条；api.json 327 provider / 9894 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 684 条；api.json 327 provider / 9887 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
