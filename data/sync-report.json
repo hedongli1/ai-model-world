@@ -116,222 +116,222 @@
   },
   "counts": {
     "epochParamStrippedMatches": 4,
-    "fromModelsDev": 685,
-    "models": 819,
+    "fromModelsDev": 686,
+    "models": 820,
     "pendingDiscoveries": 87,
-    "promotedDiscoveries": 78,
+    "promotedDiscoveries": 77,
     "quickPromotedDiscoveries": 21,
     "releaseDateOutliersDropped": 22,
-    "resurrected": 1,
-    "retiredThisRun": 56,
-    "retiredTotal": 56,
-    "vendors": 96
+    "resurrected": 0,
+    "retiredThisRun": 57,
+    "retiredTotal": 57,
+    "vendors": 97
   },
   "coverage": {
     "benchmarks.aime": {
       "filled": 228,
       "pct": 27.8,
-      "total": 819
+      "total": 820
     },
     "benchmarks.arc_agi_2": {
       "filled": 130,
       "pct": 15.9,
-      "total": 819
+      "total": 820
     },
     "benchmarks.eci": {
       "filled": 228,
       "pct": 27.8,
-      "total": 819
+      "total": 820
     },
     "benchmarks.fiction_live": {
       "filled": 46,
       "pct": 5.6,
-      "total": 819
+      "total": 820
     },
     "benchmarks.gpqa_diamond": {
       "filled": 230,
-      "pct": 28.1,
-      "total": 819
+      "pct": 28,
+      "total": 820
     },
     "benchmarks.swe_bench_pro": {
       "filled": 58,
       "pct": 7.1,
-      "total": 819
+      "total": 820
     },
     "benchmarks.swe_bench_vendor": {
       "filled": 44,
       "pct": 5.4,
-      "total": 819
+      "total": 820
     },
     "benchmarks.swe_bench_verified": {
       "filled": 48,
       "pct": 5.9,
-      "total": 819
+      "total": 820
     },
     "benchmarks.webdev_arena_elo": {
       "filled": 137,
       "pct": 16.7,
-      "total": 819
+      "total": 820
     },
     "benchmarks.任一编程信号": {
       "filled": 112,
       "pct": 13.7,
-      "total": 819
+      "total": 820
     },
     "benchmarks.任一编程信号(含 WebDev Arena)": {
       "filled": 180,
       "pct": 22,
-      "total": 819
+      "total": 820
     },
     "capabilities.promptCaching": {
-      "filled": 673,
-      "pct": 82.2,
-      "total": 819
+      "filled": 675,
+      "pct": 82.3,
+      "total": 820
     },
     "capabilities.reasoning": {
-      "filled": 695,
+      "filled": 696,
       "pct": 84.9,
-      "total": 819
+      "total": 820
     },
     "capabilities.structuredOutput": {
       "filled": 1,
       "pct": 0.1,
-      "total": 819
+      "total": 820
     },
     "capabilities.toolCall": {
-      "filled": 695,
+      "filled": 696,
       "pct": 84.9,
-      "total": 819
+      "total": 820
     },
     "coding.两条以上赛制": {
       "filled": 234,
-      "pct": 28.6,
-      "total": 819
+      "pct": 28.5,
+      "total": 820
     },
     "coding.任一百分数成绩": {
       "filled": 248,
-      "pct": 30.3,
-      "total": 819
+      "pct": 30.2,
+      "total": 820
     },
     "coding.任一编程成绩": {
       "filled": 284,
-      "pct": 34.7,
-      "total": 819
+      "pct": 34.6,
+      "total": 820
     },
     "coding.有第三方复核成绩": {
       "filled": 257,
-      "pct": 31.4,
-      "total": 819
+      "pct": 31.3,
+      "total": 820
     },
     "contextWindow": {
-      "filled": 807,
+      "filled": 808,
       "pct": 98.5,
-      "total": 819
+      "total": 820
     },
     "id": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     },
     "knowledgeCutoff": {
       "filled": 303,
       "pct": 37,
-      "total": 819
+      "total": 820
     },
     "license": {
       "filled": 285,
       "pct": 34.8,
-      "total": 819
+      "total": 820
     },
     "maxOutput": {
-      "filled": 777,
+      "filled": 778,
       "pct": 94.9,
-      "total": 819
+      "total": 820
     },
     "modalities.input": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     },
     "modalities.output": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     },
     "name": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     },
     "openWeights": {
-      "filled": 695,
+      "filled": 696,
       "pct": 84.9,
-      "total": 819
+      "total": 820
     },
     "params.activeB": {
       "filled": 46,
       "pct": 5.6,
-      "total": 819
+      "total": 820
     },
     "params.confidence!=unknown": {
-      "filled": 765,
+      "filled": 766,
       "pct": 93.4,
-      "total": 819
+      "total": 820
     },
     "params.sizeTier": {
-      "filled": 382,
-      "pct": 46.6,
-      "total": 819
+      "filled": 383,
+      "pct": 46.7,
+      "total": 820
     },
     "params.totalB": {
       "filled": 383,
-      "pct": 46.8,
-      "total": 819
+      "pct": 46.7,
+      "total": 820
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 500,
+      "filled": 501,
       "pct": 61.1,
-      "total": 819
+      "total": 820
     },
     "pricing.inputPerMTok": {
-      "filled": 672,
-      "pct": 82.1,
-      "total": 819
+      "filled": 674,
+      "pct": 82.2,
+      "total": 820
     },
     "pricing.outputPerMTok": {
-      "filled": 662,
-      "pct": 80.8,
-      "total": 819
+      "filled": 664,
+      "pct": 81,
+      "total": 820
     },
     "releaseDate": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     },
     "releaseDatePrecision.day": {
       "filled": 817,
-      "pct": 99.8,
-      "total": 819
+      "pct": 99.6,
+      "total": 820
     },
     "scores.三条以上榜单": {
       "filled": 315,
-      "pct": 38.5,
-      "total": 819
+      "pct": 38.4,
+      "total": 820
     },
     "scores.任一成绩": {
       "filled": 380,
-      "pct": 46.4,
-      "total": 819
+      "pct": 46.3,
+      "total": 820
     },
     "trainingComputeFlop": {
       "filled": 100,
       "pct": 12.2,
-      "total": 819
+      "total": 820
     },
     "vendorId": {
-      "filled": 819,
+      "filled": 820,
       "pct": 100,
-      "total": 819
+      "total": 820
     }
   },
   "epochBenchmarkRows": {
@@ -598,12 +598,12 @@
         "curated": false,
         "file": "chess_puzzles.csv",
         "inEci": true,
-        "landed": 120,
+        "landed": 121,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 175,
+        "rows": 176,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 175,
+        "scored": 176,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1907,50 +1907,50 @@
       "contextWindow": 751,
       "maxOutput": 722,
       "modalities": 763,
-      "pricing.inputPerMTok": 630,
-      "pricing.outputPerMTok": 621
+      "pricing.inputPerMTok": 631,
+      "pricing.outputPerMTok": 622
     },
     "before": {
-      "contextWindow": 670,
-      "maxOutput": 640,
-      "modalities": 685,
-      "pricing.inputPerMTok": 509,
-      "pricing.outputPerMTok": 502
+      "contextWindow": 671,
+      "maxOutput": 641,
+      "modalities": 686,
+      "pricing.inputPerMTok": 511,
+      "pricing.outputPerMTok": 504
     },
     "bySource": {
       "contextWindow": {
         "litellm": 3,
-        "openrouter": 46,
+        "openrouter": 45,
         "vercel-gateway": 32
       },
       "maxOutput": {
         "litellm": 4,
-        "openrouter": 46,
+        "openrouter": 45,
         "vercel-gateway": 32
       },
       "modalities": {
-        "openrouter": 46,
+        "openrouter": 45,
         "vercel-gateway": 32
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 57,
-        "openrouter": 31,
+        "openrouter": 30,
         "vercel-gateway": 11
       },
       "pricing.inputPerMTok": {
-        "litellm": 81,
+        "litellm": 80,
         "openrouter": 29,
         "vercel-gateway": 11
       },
       "pricing.outputPerMTok": {
-        "litellm": 79,
+        "litellm": 78,
         "openrouter": 29,
         "vercel-gateway": 11
       }
     },
     "liveModels": 763
   },
-  "generatedAt": "2026-12-07T10:29:49.450Z",
+  "generatedAt": "2026-12-08T03:09:48.866Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2049,7 +2049,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7341 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7344 条（对话类 5000 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2057,11 +2057,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 685 条；api.json 327 provider / 9890 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 686 条；api.json 329 provider / 9981 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "464 条；已剔除 artificial_analysis 217 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "469 条；已剔除 artificial_analysis 226 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
