@@ -399,7 +399,7 @@
     {
       "id": "frontiermath_erdos",
       "inEci": false,
-      "models": 19,
+      "models": 20,
       "randomBaseline": 0,
       "releaseDate": "2026-09-03",
       "scoreCeiling": 100,
@@ -675,7 +675,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 51,
+      "models": 52,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -1177,7 +1177,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-08T03:09:48.866Z",
+  "generatedAt": "2026-12-09T00:18:07.389Z",
   "models": [
     {
       "benchmarks": {
@@ -10023,8 +10023,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.368
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -10811,8 +10811,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.36,
-        "outputPerMTok": 2.21
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.8
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -10826,8 +10826,8 @@
         "modalities": "openrouter",
         "name": "derived",
         "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "litellm",
-        "pricing.outputPerMTok": "litellm",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
         "releaseDate": "epoch.ai",
         "releaseDatePrecision": "epoch.ai",
         "scores": "derived",
@@ -11030,7 +11030,7 @@
         "totalB": 27.78
       },
       "pricing": {
-        "cachedInputPerMTok": 0.025,
+        "cachedInputPerMTok": 0.0249,
         "inputPerMTok": 0.6,
         "outputPerMTok": 3.6
       },
@@ -11223,7 +11223,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.108,
+        "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -12628,9 +12628,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.08,
-        "inputPerMTok": 0.4,
-        "outputPerMTok": 1.6
+        "cachedInputPerMTok": 0.056,
+        "inputPerMTok": 0.276,
+        "outputPerMTok": 1.101
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -13206,9 +13206,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.016,
-        "inputPerMTok": 0.15,
-        "outputPerMTok": 0.47
+        "cachedInputPerMTok": 0.014,
+        "inputPerMTok": 0.113,
+        "outputPerMTok": 0.382
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -15240,9 +15240,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0825,
-        "inputPerMTok": 0.33,
-        "outputPerMTok": 2.75
+        "cachedInputPerMTok": 0.03,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 2.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -16067,8 +16067,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 1.325,
-        "inputPerMTok": 2.5,
-        "outputPerMTok": 5
+        "inputPerMTok": 2.65,
+        "outputPerMTok": 5.3
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -18258,6 +18258,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 98.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1000000,
@@ -18484,6 +18492,14 @@
           "score": 70.61,
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/lmca",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 98.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -29565,7 +29581,7 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-2.0-lite",
       "knowledgeCutoff": null,
@@ -29640,7 +29656,7 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-2.0-mini",
       "knowledgeCutoff": null,
@@ -29715,12 +29731,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-2.0-pro",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 128000,
+      "maxOutput": 131072,
       "modalities": {
         "input": [
           "image",
@@ -29789,12 +29805,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 1024000,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-11-15T08:24:30.990Z",
       "id": "bytedance-seed/seed-2.1-lite",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 256000,
+      "maxOutput": 262144,
       "modalities": {
         "input": [
           "audio",
@@ -29860,12 +29876,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 1024000,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-2.1-pro",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 256000,
+      "maxOutput": 262144,
       "modalities": {
         "input": [
           "image",
@@ -29930,12 +29946,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-2.1-turbo",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 256000,
+      "maxOutput": 262144,
       "modalities": {
         "input": [
           "image",
@@ -30004,12 +30020,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 128000,
+      "contextWindow": 131072,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-character",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 32000,
+      "maxOutput": 32768,
       "modalities": {
         "input": [
           "image",
@@ -30071,12 +30087,12 @@
         "toolCall": true
       },
       "coding": [],
-      "contextWindow": 1024000,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/seed-evolving",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 256000,
+      "maxOutput": 262144,
       "modalities": {
         "input": [
           "image",
@@ -39276,7 +39292,7 @@
         "totalB": 1623.5
       },
       "pricing": {
-        "cachedInputPerMTok": 0.044,
+        "cachedInputPerMTok": 0.0468,
         "inputPerMTok": 1.32,
         "outputPerMTok": 3.96
       },
@@ -50746,6 +50762,77 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-09T00:18:07.389Z",
+      "id": "google/gemini-nano-banana-3",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 65536,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "image",
+          "text"
+        ]
+      },
+      "name": "Gemini Nano Banana 3",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.15,
+        "inputPerMTok": 1.5,
+        "outputPerMTok": 7.5
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "vercel-gateway",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-08",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "google-gemini-nano-banana-3",
+      "trainingComputeFlop": null,
+      "vendorId": "google"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": false,
         "reasoning": true,
         "structuredOutput": null,
@@ -51919,9 +52006,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0125,
-        "inputPerMTok": 0.04455,
-        "outputPerMTok": 0.16335
+        "cachedInputPerMTok": 0.03825,
+        "inputPerMTok": 0.0765,
+        "outputPerMTok": 0.2295
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -58763,6 +58850,75 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-09T00:18:07.389Z",
+      "id": "meta/muse-ember-1.1",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 524288,
+      "modalities": {
+        "input": [
+          "audio",
+          "image",
+          "pdf",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Muse Ember 1.1",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-08",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "meta-muse-ember-1-1",
+      "trainingComputeFlop": null,
+      "vendorId": "meta"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
         "swe_bench_pro": 51.2,
         "swe_bench_vendor": 76,
         "swe_bench_verified": null,
@@ -63870,12 +64026,12 @@
           "text"
         ]
       },
-      "name": "MiniMax Text 01 (MiniMax)",
-      "openWeights": false,
+      "name": "MiniMax-Text-01",
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "unknown",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 454.84
       },
       "pricing": {
         "cachedInputPerMTok": null,
@@ -63890,6 +64046,7 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
+        "params.totalB": "huggingface",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -65372,8 +65529,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32403,
-        "outputPerMTok": 0.43204
+        "inputPerMTok": 0.32595,
+        "outputPerMTok": 0.4346
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -75905,8 +76062,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.1,
-        "inputPerMTok": 0.25,
-        "outputPerMTok": 2
+        "inputPerMTok": 0.5,
+        "outputPerMTok": 2.2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -93056,6 +93213,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "frontiermath_erdos",
+          "score": 1.47,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontiermath_tier_4_v2",
           "score": 92.68,
           "source": "epoch.ai",
@@ -100874,11 +101039,12 @@
         "name": "derived",
         "releaseDate": "vercel-gateway",
         "releaseDatePrecision": "vercel-gateway",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-04",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-09",
       "scores": [],
       "slug": "stealth-tinsel-alpha",
       "trainingComputeFlop": null,
@@ -103911,7 +104077,7 @@
         "arc_agi_2": 49.31,
         "eci": 151.67,
         "fiction_live": null,
-        "gpqa_diamond": 86.81,
+        "gpqa_diamond": 86.93,
         "swe_bench_pro": null,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
@@ -104013,7 +104179,7 @@
         {
           "attribution": "third-party",
           "league": "chess_puzzles",
-          "score": 39,
+          "score": 42,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -104053,7 +104219,7 @@
         {
           "attribution": "third-party",
           "league": "gpqa_diamond",
-          "score": 86.81,
+          "score": 86.93,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -104061,7 +104227,7 @@
         {
           "attribution": "third-party",
           "league": "simpleqa_verified",
-          "score": 9,
+          "score": 8.6,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -104723,7 +104889,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": false
@@ -104751,12 +104917,11 @@
         "totalB": 13
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 0.3,
-        "outputPerMTok": 0.5
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -104767,9 +104932,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -104863,15 +105025,15 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [],
       "contextWindow": 524288,
       "firstSeenAt": "2026-11-25T10:24:52.656Z",
       "id": "upstage/solar-mini-4-5",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-08",
       "license": null,
       "maxOutput": 131072,
       "modalities": {
@@ -104882,8 +105044,8 @@
           "text"
         ]
       },
-      "name": "Solar Mini 4 5",
-      "openWeights": null,
+      "name": "Solar Mini 4.5",
+      "openWeights": false,
       "params": {
         "activeB": null,
         "confidence": "estimated",
@@ -104892,20 +105054,24 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.001,
-        "inputPerMTok": 0.01,
-        "outputPerMTok": 0.04
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
         "vendorId": "derived"
@@ -115569,38 +115735,38 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
-      "note": "请求 362 个开源模型，成功 361，失败 1",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "note": "请求 363 个开源模型，成功 362，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
-      "note": "7344 条（对话类 5000 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "note": "7439 条（对话类 5091 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
-      "note": "models.json 686 条；api.json 329 provider / 9981 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "note": "models.json 688 条；api.json 329 provider / 10033 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
-      "note": "469 条；已剔除 artificial_analysis 226 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "note": "476 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -115609,8 +115775,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-08T03:09:48.866Z",
-      "note": "531 条（language 328 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "note": "532 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -115982,7 +116148,7 @@
       "homepage": "https://liquid.ai",
       "id": "liquid",
       "motif": "droplet",
-      "name": "Liquid Inference",
+      "name": "Architect Inference",
       "nameZh": "Liquid AI"
     },
     {
