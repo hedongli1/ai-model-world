@@ -399,7 +399,7 @@
     {
       "id": "frontiermath_erdos",
       "inEci": false,
-      "models": 20,
+      "models": 21,
       "randomBaseline": 0,
       "releaseDate": "2026-09-03",
       "scoreCeiling": 100,
@@ -1177,7 +1177,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-09T00:18:07.389Z",
+  "generatedAt": "2026-12-09T13:34:26.519Z",
   "models": [
     {
       "benchmarks": {
@@ -4409,7 +4409,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": null,
         "structuredOutput": null,
         "toolCall": null
@@ -4429,7 +4429,7 @@
       "id": "alibaba/qwen3-235b-a22b-2507",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "modalities": {
         "input": [
           "text"
@@ -4446,9 +4446,9 @@
         "totalB": 235
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.14,
-        "outputPerMTok": 0.8
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.55
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -4464,7 +4464,6 @@
         "name": "derived",
         "params.activeB": "derived",
         "params.totalB": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
         "pricing.inputPerMTok": "openrouter",
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "epoch.ai",
@@ -6368,8 +6367,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.014,
-        "inputPerMTok": 0.1,
-        "outputPerMTok": 0.4
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.6
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -11030,7 +11029,7 @@
         "totalB": 27.78
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0249,
+        "cachedInputPerMTok": 0.09462,
         "inputPerMTok": 0.6,
         "outputPerMTok": 3.6
       },
@@ -11223,7 +11222,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.104,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -39665,7 +39664,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.2,
-        "outputPerMTok": 0.8
+        "outputPerMTok": 0.74
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -51668,8 +51667,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.02,
-        "inputPerMTok": 0.04,
-        "outputPerMTok": 0.08
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.09
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -52006,9 +52005,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
-        "inputPerMTok": 0.0765,
-        "outputPerMTok": 0.2295
+        "cachedInputPerMTok": 0.045,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.27
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -58856,7 +58855,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -58884,15 +58883,18 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "unknown",
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.002,
+        "inputPerMTok": 0.07,
+        "outputPerMTok": 0.35
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -58900,6 +58902,10 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -65529,8 +65535,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32595,
-        "outputPerMTok": 0.4346
+        "inputPerMTok": 0.32538,
+        "outputPerMTok": 0.43384
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -69448,7 +69454,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.02116,
+        "cachedInputPerMTok": 0.09945,
         "inputPerMTok": 0.1989,
         "outputPerMTok": 0.595
       },
@@ -70506,8 +70512,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 2.2,
-        "outputPerMTok": 6.6
+        "inputPerMTok": 1.2,
+        "outputPerMTok": 1.2
       },
       "provenance": {
         "benchmarks.eci": "epoch.ai",
@@ -70522,8 +70528,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -76061,9 +76067,9 @@
         "totalB": 560.52
       },
       "pricing": {
-        "cachedInputPerMTok": 0.1,
-        "inputPerMTok": 0.5,
-        "outputPerMTok": 2.2
+        "cachedInputPerMTok": 0.12,
+        "inputPerMTok": 0.6,
+        "outputPerMTok": 2.4
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -94012,6 +94018,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "frontiermath_erdos",
+          "score": 11.76,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontiermath_tier_4_v2",
           "score": 95.12,
           "source": "epoch.ai",
@@ -95155,7 +95169,7 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.02,
+        "cachedInputPerMTok": 0.0275,
         "inputPerMTok": 0.05,
         "outputPerMTok": 0.2
       },
@@ -115735,38 +115749,38 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
       "note": "请求 363 个开源模型，成功 362，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
-      "note": "7439 条（对话类 5091 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "note": "7455 条（对话类 5105 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
-      "note": "models.json 688 条；api.json 329 provider / 10033 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "note": "models.json 688 条；api.json 329 provider / 10038 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
-      "note": "476 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "note": "475 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -115775,7 +115789,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-09T00:18:07.389Z",
+      "fetchedAt": "2026-12-09T13:34:26.519Z",
       "note": "532 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
@@ -116728,7 +116742,7 @@
       "homepage": "https://x.ai",
       "id": "xai",
       "motif": "voidx",
-      "name": "xAI",
+      "name": "SpaceXSI",
       "nameZh": "xAI"
     },
     {
