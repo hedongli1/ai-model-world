@@ -1950,7 +1950,7 @@
     },
     "liveModels": 764
   },
-  "generatedAt": "2026-12-09T13:34:26.519Z",
+  "generatedAt": "2026-12-10T04:30:50.903Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2048,7 +2048,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7455 条（对话类 5105 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7487 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2056,11 +2056,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 688 条；api.json 329 provider / 10038 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 688 条；api.json 329 provider / 10045 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "475 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "474 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2068,7 +2068,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "532 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "535 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },

@@ -1177,7 +1177,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-09T13:34:26.519Z",
+  "generatedAt": "2026-12-10T04:30:50.903Z",
   "models": [
     {
       "benchmarks": {
@@ -11222,7 +11222,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.104,
+        "cachedInputPerMTok": 0.108,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -38038,7 +38038,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.028,
-        "inputPerMTok": 0.15,
+        "inputPerMTok": 0.1596,
         "outputPerMTok": 0.399625
       },
       "provenance": {
@@ -39291,7 +39291,7 @@
         "totalB": 1623.5
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0468,
+        "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
         "outputPerMTok": 3.96
       },
@@ -52005,9 +52005,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.03825,
+        "inputPerMTok": 0.0765,
+        "outputPerMTok": 0.2295
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -65535,8 +65535,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32538,
-        "outputPerMTok": 0.43384
+        "inputPerMTok": 0.3264,
+        "outputPerMTok": 0.4352
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -76067,9 +76067,9 @@
         "totalB": 560.52
       },
       "pricing": {
-        "cachedInputPerMTok": 0.12,
-        "inputPerMTok": 0.6,
-        "outputPerMTok": 2.4
+        "cachedInputPerMTok": 0.06,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -76451,8 +76451,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.16
+        "inputPerMTok": 0.025,
+        "outputPerMTok": 0.1
       },
       "provenance": {
         "benchmarks.swe_bench_vendor": "models.dev",
@@ -103151,7 +103151,7 @@
         "totalB": 298.79
       },
       "pricing": {
-        "cachedInputPerMTok": 0.033,
+        "cachedInputPerMTok": 0.035,
         "inputPerMTok": 0.14,
         "outputPerMTok": 0.58
       },
@@ -111036,9 +111036,9 @@
         "totalB": 1013.57
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0071,
-        "inputPerMTok": 0.48,
-        "outputPerMTok": 1.7143
+        "cachedInputPerMTok": 0.003625,
+        "inputPerMTok": 0.435,
+        "outputPerMTok": 0.87
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -115749,38 +115749,38 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
       "note": "请求 363 个开源模型，成功 362，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
-      "note": "7455 条（对话类 5105 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
+      "note": "7487 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
-      "note": "models.json 688 条；api.json 329 provider / 10038 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
+      "note": "models.json 688 条；api.json 329 provider / 10045 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
-      "note": "475 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
+      "note": "474 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -115789,8 +115789,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-09T13:34:26.519Z",
-      "note": "532 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-10T04:30:50.903Z",
+      "note": "535 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
