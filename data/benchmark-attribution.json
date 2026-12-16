@@ -3217,6 +3217,18 @@
         "sourceUrl": "https://console.sakana.ai/models"
       }
     },
+    "sakana/fugu-max-v2": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": null,
+        "rawName": "DeepSWE",
+        "score": 85,
+        "sourceHost": "sakana.ai",
+        "sourceUrl": "https://sakana.ai/sakana-code-release/"
+      }
+    },
     "sakana/fugu-ultra": {
       "livecodebench": {
         "attributionType": "vendor-self-reported",
@@ -3858,5 +3870,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-15T10:58:30.322Z"
+  "generatedAt": "2026-12-16T06:47:02.029Z"
 }
