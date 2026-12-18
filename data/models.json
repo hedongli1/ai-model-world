@@ -1201,7 +1201,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-17T18:37:23.413Z",
+  "generatedAt": "2026-12-18T07:08:33.753Z",
   "models": [
     {
       "benchmarks": {
@@ -13066,7 +13066,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.32,
+        "inputPerMTok": 0.33,
         "outputPerMTok": 2.4
       },
       "provenance": {
@@ -13494,7 +13494,7 @@
         "totalB": 180
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.03,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.5
       },
@@ -18053,7 +18053,7 @@
         {
           "attribution": "third-party",
           "league": "rli",
-          "score": 16.1,
+          "score": 15.83,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -33956,8 +33956,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.007,
-        "inputPerMTok": 0.2574,
-        "outputPerMTok": 1.0287
+        "inputPerMTok": 0.29,
+        "outputPerMTok": 0.89
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -38943,7 +38943,7 @@
         "totalB": 296.35
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0223,
+        "cachedInputPerMTok": 0.028,
         "inputPerMTok": 0.2,
         "outputPerMTok": 0.399
       },
@@ -40231,7 +40231,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
-        "outputPerMTok": 3.8
+        "outputPerMTok": 3.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40610,7 +40610,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.2,
-        "outputPerMTok": 0.74
+        "outputPerMTok": 0.8
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40980,8 +40980,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.28,
-        "outputPerMTok": 1.08
+        "inputPerMTok": 0.2907,
+        "outputPerMTok": 1.1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41475,8 +41475,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.24,
-        "outputPerMTok": 0.698
+        "inputPerMTok": 0.213,
+        "outputPerMTok": 0.67706
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41728,6 +41728,76 @@
       ],
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "trainingComputeFlop": 4.32e+24,
+      "vendorId": "deepseek"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-18T07:08:33.753Z",
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Deepseek V4.1 Flash 1214 Fast",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.5,
+        "outputPerMTok": 2
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "vercel-gateway",
+        "pricing.inputPerMTok": "vercel-gateway",
+        "pricing.outputPerMTok": "vercel-gateway",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "deepseek-deepseek-v4-1-flash-1214-fast",
+      "trainingComputeFlop": null,
       "vendorId": "deepseek"
     },
     {
@@ -47671,7 +47741,7 @@
     {
       "benchmarks": {
         "aime": 95.6,
-        "arc_agi_2": 77.1,
+        "arc_agi_2": 77.08,
         "eci": 156.02,
         "fiction_live": null,
         "gpqa_diamond": 94.44,
@@ -47905,7 +47975,7 @@
         {
           "attribution": "third-party",
           "league": "arc_agi_2",
-          "score": 77.1,
+          "score": 77.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -53567,9 +53637,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.009225,
+        "inputPerMTok": 0.032878,
+        "outputPerMTok": 0.120553
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -57688,6 +57758,73 @@
       "slug": "liquid-lfm3-1-7b",
       "trainingComputeFlop": null,
       "vendorId": "liquid"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-18T07:08:33.753Z",
+      "id": "literal-labs/whittle-9b",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 81920,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Whittle 9B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "totalB": 9
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "derived",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-01",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "literal-labs-whittle-9b",
+      "trainingComputeFlop": null,
+      "vendorId": "literal-labs"
     },
     {
       "benchmarks": {
@@ -61821,11 +61958,12 @@
         "pricing.outputPerMTok": "litellm",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-08-21",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-18",
       "scores": [],
       "slug": "meta-muse-spark-1-2-contributor",
       "trainingComputeFlop": null,
@@ -62256,11 +62394,12 @@
         "pricing.outputPerMTok": "litellm",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-09-02",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-18",
       "scores": [],
       "slug": "meta-muse-spark-1-3-contributor",
       "trainingComputeFlop": null,
@@ -68174,8 +68313,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32112,
-        "outputPerMTok": 0.42816
+        "inputPerMTok": 0.32133,
+        "outputPerMTok": 0.42844
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -68909,6 +69048,7 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "trainingComputeFlop": "epoch.ai",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-17",
@@ -68916,7 +69056,7 @@
       "retiredAt": null,
       "scores": [],
       "slug": "mistral-mistral-5-flash",
-      "trainingComputeFlop": null,
+      "trainingComputeFlop": 4.34e+24,
       "vendorId": "mistral"
     },
     {
@@ -68980,6 +69120,7 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "trainingComputeFlop": "epoch.ai",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-17",
@@ -68987,7 +69128,7 @@
       "retiredAt": null,
       "scores": [],
       "slug": "mistral-mistral-5-nano",
-      "trainingComputeFlop": null,
+      "trainingComputeFlop": 8.44e+23,
       "vendorId": "mistral"
     },
     {
@@ -74892,7 +75033,7 @@
         {
           "attribution": "third-party",
           "league": "weirdml",
-          "score": 39.36,
+          "score": 36.68,
           "source": "epoch.ai",
           "sourceUrl": "https://htihle.github.io/weirdml.html",
           "unit": "pct"
@@ -106342,8 +106483,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.46,
-        "outputPerMTok": 2.42
+        "inputPerMTok": 1.08,
+        "outputPerMTok": 3.68
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -107905,6 +108046,74 @@
       "slug": "tencent-hy4-preview",
       "trainingComputeFlop": null,
       "vendorId": "tencent"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-18T07:08:33.753Z",
+      "id": "tether/visionpsy2-850m",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "VisionPsy2-850M",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 0.85
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-03",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tether-visionpsy2-850m",
+      "trainingComputeFlop": null,
+      "vendorId": "tether"
     },
     {
       "benchmarks": {
@@ -120454,38 +120663,38 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 351 行；去重后 445 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 359 行；去重后 445 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "请求 372 个开源模型，成功 371，失败 1",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "请求 374 个开源模型，成功 373，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "7601 条（对话类 5202 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "7613 条（对话类 5212 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "models.json 706 条；api.json 330 provider / 10189 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "models.json 708 条；api.json 330 provider / 10248 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "473 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "472 条；已剔除 artificial_analysis 233 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -120494,8 +120703,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-17T18:37:23.413Z",
-      "note": "548 条（language 326 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-18T07:08:33.753Z",
+      "note": "549 条（language 327 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -120879,6 +121088,16 @@
       "motif": "droplet",
       "name": "Architect Inference",
       "nameZh": "Liquid AI"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "literal-labs",
+      "motif": "wanderer",
+      "name": "Literal Labs",
+      "nameZh": "Literal Labs"
     },
     {
       "accentColor": "#7c8da6",
@@ -121359,6 +121578,16 @@
       "motif": "penguin",
       "name": "Tencent",
       "nameZh": "腾讯混元"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "tether",
+      "motif": "wanderer",
+      "name": "Tether",
+      "nameZh": "Tether"
     },
     {
       "accentColor": "#7c8da6",

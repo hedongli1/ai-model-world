@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-17T18:37:23.413Z",
+  "generatedAt": "2026-12-18T07:08:33.753Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -398,6 +398,10 @@
       "basis": "price+naming",
       "tier": 2
     },
+    "deepseek/deepseek-v4.1-flash-1214-fast": {
+      "basis": "price+naming",
+      "tier": 2
+    },
     "deepseek/deepseek-v4.1-flash-fast": {
       "basis": "price+naming",
       "tier": 2
@@ -690,17 +694,9 @@
       "basis": "price",
       "tier": 2
     },
-    "meta/muse-spark-1.2-contributor": {
-      "basis": "price",
-      "tier": 1
-    },
     "meta/muse-spark-1.3": {
       "basis": "price",
       "tier": 2
-    },
-    "meta/muse-spark-1.3-contributor": {
-      "basis": "price",
-      "tier": 1
     },
     "meta/muse-wonder": {
       "basis": "price",
